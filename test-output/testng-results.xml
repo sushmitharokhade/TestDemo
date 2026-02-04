@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="3" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-01T16:47:09 IST" name="Suite" finished-at="2026-02-01T16:47:52 IST" duration-ms="42886">
+    <groups>
+      <group name="purchase">
+        <method signature="SubmitorderTest.submitorder(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:rahulacedamy.Test.SubmitorderTest@6a6cb05c]" name="submitorder" class="rahulacedamy.Test.SubmitorderTest"/>
+      </group> <!-- purchase -->
+    </groups>
+    <test started-at="2026-02-01T16:47:09 IST" name="submit order Test" finished-at="2026-02-01T16:47:52 IST" duration-ms="42886">
+      <class name="rahulacedamy.Test.SubmitorderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulacedamy.Test.SubmitorderTest@6a6cb05c]" started-at="2026-02-01T16:47:09 IST" name="launchApplication" finished-at="2026-02-01T16:47:34 IST" duration-ms="25352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitorder(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:rahulacedamy.Test.SubmitorderTest@6a6cb05c]" started-at="2026-02-01T16:47:34 IST" name="submitorder" data-provider="getToData" finished-at="2026-02-01T16:47:43 IST" duration-ms="9192" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sushmitha.r@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sush@1994]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[ADIDAS ORIGINAL]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitorder -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:rahulacedamy.Test.SubmitorderTest@6a6cb05c]" started-at="2026-02-01T16:47:43 IST" name="teardown" finished-at="2026-02-01T16:47:45 IST" duration-ms="1939" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulacedamy.Test.SubmitorderTest@6a6cb05c]" started-at="2026-02-01T16:47:45 IST" name="launchApplication" finished-at="2026-02-01T16:47:49 IST" duration-ms="3554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitorder(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:rahulacedamy.Test.SubmitorderTest@6a6cb05c]" started-at="2026-02-01T16:47:49 IST" name="submitorder" data-provider="getToData" finished-at="2026-02-01T16:47:51 IST" duration-ms="2394" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sushmitha.ar@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sush@1992]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[IPHONE 13 PRO]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element is not clickable at point (978, 787)
+  (Session info: chrome=144.0.7559.110)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4835539f4c7a4885c2db95708c3d9ec0, clickElement {id=f.CA86AB93908F23DE91BEA2D6191FB139.d.FF1873916B3FCD88682275A9B633AE1F.e.81}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.110, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\sushm\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59720}, goog:processID: 18204, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59720/devtoo..., se:cdpVersion: 144.0.7559.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on windows (4835539f4c7a4885c2db95708c3d9ec0)] -> xpath: //div[contains(@class, 'mb-3')]]] -> xpath: .//button[contains(text(),'Add To Cart')]]
+Session ID: 4835539f4c7a4885c2db95708c3d9ec0]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (978, 787)
+  (Session info: chrome=144.0.7559.110)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4835539f4c7a4885c2db95708c3d9ec0, clickElement {id=f.CA86AB93908F23DE91BEA2D6191FB139.d.FF1873916B3FCD88682275A9B633AE1F.e.81}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.110, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\sushm\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59720}, goog:processID: 18204, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59720/devtoo..., se:cdpVersion: 144.0.7559.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on windows (4835539f4c7a4885c2db95708c3d9ec0)] -> xpath: //div[contains(@class, 'mb-3')]]] -> xpath: .//button[contains(text(),'Add To Cart')]]
+Session ID: 4835539f4c7a4885c2db95708c3d9ec0
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at rahulacedamy.pageobjects.ProductCatalogue.addProducttoCart(ProductCatalogue.java:57)
+at rahulacedamy.Test.SubmitorderTest.submitorder(SubmitorderTest.java:35)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitorder -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:rahulacedamy.Test.SubmitorderTest@6a6cb05c]" started-at="2026-02-01T16:47:51 IST" name="teardown" finished-at="2026-02-01T16:47:52 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- rahulacedamy.Test.SubmitorderTest -->
+    </test> <!-- submit order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
